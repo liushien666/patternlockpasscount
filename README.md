@@ -1,1 +1,2 @@
-# patternlockpasscount
+這是自主學習的原始程式碼
+程式碼在計算patternlock不同連線數(連線四個點道連線9個點)的密碼數及全部總和的的密碼數
